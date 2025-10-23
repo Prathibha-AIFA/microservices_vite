@@ -1,0 +1,8 @@
+node_modules
+.env
+
+backend/node_modules
+task-app/node_modules
+notes-app/node_modules
+schedule-app/node_modules
+focus-app/node_modules
